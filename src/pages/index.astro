@@ -1,13 +1,39 @@
 ---
-import "../styles/global.css"
+import "../styles/global.css";
 import Countdown from "../components/Regrets";
+import AdBox from "../components/AdBox.jsx";
 ---
 
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
-    <title>Cuenta regresiva GTA VI</title>
+    <title>🔥 Cuenta regresiva GTA VI | Fecha de lanzamiento Grand Theft Auto 6</title>
+
+    <!-- 🧠 SEO -->
+    <meta name="description" content="Cuenta regresiva en vivo para el lanzamiento de Grand Theft Auto VI (GTA 6). Descubre cuántos días faltan para su estreno oficial el 26 de mayo de 2026." />
+    <meta name="keywords" content="GTA VI, GTA 6, cuenta regresiva GTA, lanzamiento Grand Theft Auto 6, Rockstar Games, fecha GTA VI, countdown GTA 6" />
+    <meta property="og:title" content="Cuenta regresiva GTA VI - 26 mayo 2026" />
+    <meta property="og:description" content="Faltan pocos días para el estreno de GTA 6. Mira la cuenta regresiva en tiempo real." />
+    <meta property="og:image" content="https://tu-dominio.com/preview.jpg" />
+    <meta property="og:url" content="https://tu-dominio.com" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://tu-dominio.com/" />
+
+    <!-- 💰 Google AdSense -->
+    <script
+      async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2582339579737268"
+      crossorigin="anonymous">
+    </script>
+
+    <style>
+      @keyframes gradientShift {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+    </style>
   </head>
 
   <body
@@ -16,25 +42,34 @@ import Countdown from "../components/Regrets";
            background-size: 400% 400%;
            animation: gradientShift 10s ease infinite;"
   >
-    <style>
-      @keyframes gradientShift {
-        0% { background-position: 0% 50%; }
-        50% { background-position: 100% 50%; }
-        100% { background-position: 0% 50%; }
-      }
-    </style>
 
-    <!-- Anuncio -->
-    <div class="absolute top-3 right-3 bg-white/10 	rounded-xl p-3 text-xs w-40 h-64 flex items-center justify-center shadow-md backdrop-blur-md">
-      <p class="text-white/70">Anuncio</p>
+    <!-- 📢 Anuncio -->
+    <div class="absolute top-3 right-3 bg-white/10 rounded-xl p-3 text-xs w-40 h-64 flex items-center justify-center shadow-md backdrop-blur-md">
+      <AdBox client:only="react" />
     </div>
 
+    <!-- 🏁 Título -->
     <h1 class="text-3xl md:text-5xl font-bold mb-6 drop-shadow-lg">
-      Cuenta regresiva para GTA&nbsp;VI
+      Cuenta regresiva para <span class="text-pink-300">GTA&nbsp;VI</span>
     </h1>
 
+    <!-- ⏳ Componente React -->
     <Countdown client:load />
 
+    <!-- 📄 Texto SEO -->
+    <section class="max-w-2xl mt-8 text-sm text-white/80 leading-relaxed px-4">
+      <h2 class="text-lg font-bold text-white mb-2">¿Cuándo sale GTA VI?</h2>
+      <p>
+        Grand Theft Auto VI (GTA 6) estará disponible el <b>26 de mayo de 2026</b>.
+        Esta página muestra una cuenta regresiva en tiempo real para que sepas exactamente cuántos días faltan
+        para el lanzamiento más esperado de Rockstar Games.
+      </p>
+      <p class="mt-4">
+        Mantente atento a las últimas noticias, trailers oficiales y filtraciones mientras esperas el gran estreno de GTA VI.
+      </p>
+    </section>
+
+    <!-- 🕶️ Footer -->
     <footer class="absolute bottom-5 text-sm opacity-80">
       Grand Theft Auto VI — Disponible el <b>26 de mayo de 2026</b>
     </footer>
