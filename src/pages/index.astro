@@ -1,11 +1,42 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import "../styles/global.css"
+import Countdown from "../components/Regrets";
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Cuenta regresiva GTA VI</title>
+  </head>
+
+  <body
+    class="min-h-screen flex flex-col items-center justify-center text-white text-center font-mono relative overflow-hidden"
+    style="background: linear-gradient(180deg, #7c3aed, #4f46e5, #38bdf8);
+           background-size: 400% 400%;
+           animation: gradientShift 10s ease infinite;"
+  >
+    <style>
+      @keyframes gradientShift {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+    </style>
+
+    <!-- Anuncio -->
+    <div class="absolute top-3 right-3 bg-white/10 	rounded-xl p-3 text-xs w-40 h-64 flex items-center justify-center shadow-md backdrop-blur-md">
+      <p class="text-white/70">Anuncio</p>
+    </div>
+
+    <h1 class="text-3xl md:text-5xl font-bold mb-6 drop-shadow-lg">
+      Cuenta regresiva para GTA&nbsp;VI
+    </h1>
+
+    <Countdown client:load />
+
+    <footer class="absolute bottom-5 text-sm opacity-80">
+      Grand Theft Auto VI — Disponible el <b>26 de mayo de 2026</b>
+    </footer>
+  </body>
+</html>
